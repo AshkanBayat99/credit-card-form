@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>credit-card-form</title>
+  </head>
+  <body class="h-screen flex items-center justify-center bg-bg-body">
+    <section class="p-5 w-full max-w-[420px]">
+      <div class="bg-bg-form p-9 rounded-2xl shadow-form">
+        <h2 class="text-text-black text-[22.4px] font-semibold mb-7">
+          Payment Details
+        </h2>
+        <form>
+          <div class="mb-5">
+            <label
+              for="cardNumber"
+              class="block text-text-black text-[13.6px] font-medium mb-2"
+              >cardNumber</label
+            >
+            <div class="relative">
+              <i
+                class="fa-regular fa-credit-card absolute left-[14px] top-[50%] text-text-icon text-[18px] icon"
+              ></i>
+              <input
+                type="text"
+                placeholder="1234 5678 8901 1234"
+                maxlength="19"
+                autocomplete="off"
+                class="w-full py-3 px-3.5 text-[16px] border-2 border-border-form rounded-[10px] outline-none input transition-all placeholder-placeholder pl-[44px] pr-[50px]"
+              />
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="flex-grow-1 flex-shrink-1 mb-5">
+              <label
+                for="expiryDate"
+                class="block text-text-black text-[13.6px] font-medium mb-2"
+                >Expiry Date</label
+              >
+              <input
+                type="text"
+                placeholder="MM / YY"
+                maxlength="7"
+                autocomplete="off"
+                class="w-full py-3 px-3.5 text-[16px] border-2 border-border-form rounded-[10px] outline-none input transition-all placeholder-placeholder"
+              />
+            </div>
+            <div class="flex-grow-1 flex-shrink-1 mb-5">
+              <label
+                for="CVV"
+                class="block text-text-black text-[13.6px] font-medium mb-2"
+                >CVV</label
+              >
+              <input
+                type="text"
+                placeholder="123"
+                maxlength="4"
+                autocomplete="off"
+                class="w-full py-3 px-3.5 text-[16px] border-2 border-border-form rounded-[10px] outline-none input transition-all placeholder-placeholder"
+              />
+            </div>
+          </div>
+          <div class="mb-5">
+            <label
+              for="name"
+              class="block text-text-black text-[13.6px] font-medium mb-2"
+              >Cardholder Name</label
+            >
+            <input
+              type="text"
+              placeholder="John Doe"
+              autocomplete="off"
+              class="w-full py-3 px-3.5 text-[16px] border-2 border-border-form rounded-[10px] outline-none input transition-all placeholder-placeholder"
+            />
+          </div>
+          <button
+            id="payBtn"
+            type="button"
+            class="w-full p-[14px] text-[16px] font-medium bg-text-black text-bg-form border-none rounded-[10px] cursor-pointer transition-all mt-2 hover:bg-[#333]"
+          >
+            Pay Now
+          </button>
+        </form>
+      </div>
+      <div
+        id="showModal"
+        class="fixed top-0 left-0 w-full h-full bg-[#00000080] hidden flex items-center justify-center opacity-[1] z-100"
+      >
+        <div
+          class="bg-bg-form p-[40px] rounded-2xl text-center max-w-[320px] w-[90%]"
+        >
+          <div
+            class="w-[60px] h-[60px] bg-[#22c55e] text-bg-form rounded-[50%] flex items-center justify-center text-[28px] mt-0 mr-auto mb-5 ml-auto"
+          >
+            ✓
+          </div>
+          <h3 class="text-text-black text-[20px] font-semibold mb-2">
+            Payment Successul!
+          </h3>
+          <p class="text-[#666] text-[15px] mb-6">
+            Your payment has been processed.
+          </p>
+          <button
+            id="doneBtn"
+            class="py-3 px-10 text-[16px] font-medium bg-text-black text-bg-form border-none rounded-[10px] cursor-pointer transition-all"
+          >
+            Done
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

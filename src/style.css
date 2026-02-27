@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-*: initial;
+  --color-bg-body: #f5f5f5;
+  --color-bg-form: #fff;
+  --color-text-black: #1a1a1a;
+  --color-border-form: #e5e5e5;
+  --color-text-icon: #999;
+  --color-placeholder: #bbb;
+  --shadow-form: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.icon {
+  transform: translateY(-50%);
+}
+.input:focus {
+  border-color: #1a1a1a;
+}
